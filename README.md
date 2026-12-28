@@ -1,12 +1,21 @@
-- 👋 Hi, I’m @glafint @陈
-- 👀 I’m interested in books、history、etc
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# 你好，我是陈（@glafint）
 
-<!---
-glafint/glafint is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+我喜欢读书，尤其喜欢读历史。最近，我和 GPT 一起做了几个小项目。有的从书里的一场战役开始，有的只是因为听一首曲子时，想听清伴奏里某件乐器在演奏什么。
+
+## 最近在做的事
+
+*2026 年 12 月 28 日*
+
+### [革命与帝国 · 1789—1815](https://github.com/glafint/GPT6.3-)
+
+读法国大革命和拿破仑时代的历史时，我常想知道，一场战役发生的那个月，欧洲其他地方在发生什么。于是我做了一幅能按月翻看的地图，可以把两个不同月份放在一起，对照政权、参战阵营和占领区的变化。战役资料还不齐，伤亡数字没有可靠依据的地方就先留空。
+
+### [在浏览器里听《马赛曲》和《守望莱茵》](https://github.com/glafint/GPT6.3Astra-)
+
+我给这两首曲子分别做了管弦乐和军乐队版本，每首分成 16 个声部。听到一处感兴趣的地方，可以先把旋律关掉，听听其他乐器在做什么，再把旋律加回来。两个演奏器都能离线使用，也可以自己改一改配器。
+
+### [马督工 Skill](https://github.com/glafint/ma-dugong-skill)
+
+我整理了「马前卒official」的 2,189 条知乎回答，按问题和时间做了索引。整理时，我常把同一个话题下的几篇回答放在一起读。换个人来问，或者隔几个月再问，为什么有时一句话就够了，有时却值得写一篇长文？我把这些观察和用 GPT 试写的例子整理成了一份中文写作与对话 Skill。
+
+如果你也对这些题目感兴趣，欢迎来聊聊。地图上有哪一处画得不对，也欢迎带着资料来指正。
